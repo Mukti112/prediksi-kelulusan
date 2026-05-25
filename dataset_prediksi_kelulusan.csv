@@ -1,0 +1,201 @@
+NIM,Tahun_Masuk,Bulan_Lulus,IPK,IPS_Terakhir,Jumlah_MK_Gagal,SKS_Lulus,Status_Skripsi,Jumlah_Bimbingan,Kehadiran_Persen,Keaktifan_Organisasi,Penerima_Beasiswa,Ontime
+202001,2018,49,2.05,2.55,3,98,Belum,17,65,Tidak Aktif,Ya,0
+202002,2018,45,2.44,3.01,0,125,Judul ACC,20,94,Tidak Aktif,Ya,1
+202003,2022,48,2.56,3.74,2,134,Semhas,10,77,Aktif,Ya,1
+202004,2020,66,2.2,2.76,5,144,Sempro,19,76,Aktif,Tidak,0
+202005,2018,42,3.95,2.76,8,108,Skripsi,11,96,Aktif,Ya,1
+202006,2019,43,3.55,3.97,3,145,Belum,12,77,Tidak Aktif,Tidak,1
+202007,2020,45,2.71,3.34,1,128,Judul ACC,17,75,Aktif,Tidak,1
+202008,2020,61,3.98,3.28,8,104,Sempro,1,74,Aktif,Tidak,0
+202009,2020,53,2.13,3.83,5,103,Semhas,12,89,Aktif,Tidak,0
+202010,2019,46,3.49,3.08,6,147,Skripsi,12,83,Aktif,Ya,1
+202011,2021,61,2.18,2.09,1,99,Judul ACC,13,98,Aktif,Tidak,0
+202012,2022,52,3.99,3.06,8,145,Belum,3,94,Tidak Aktif,Tidak,0
+202013,2020,53,2.87,2.91,4,122,Judul ACC,16,66,Tidak Aktif,Ya,0
+202014,2020,42,3.53,3.08,8,148,Belum,19,80,Tidak Aktif,Ya,1
+202015,2020,72,3.76,3.66,4,105,Belum,7,96,Aktif,Ya,0
+202016,2021,65,3.63,3.96,8,139,Judul ACC,4,90,Aktif,Tidak,0
+202017,2022,65,2.85,2.42,8,138,Judul ACC,9,85,Tidak Aktif,Tidak,0
+202018,2021,51,2.24,2.45,5,91,Skripsi,17,74,Aktif,Ya,0
+202019,2018,66,2.46,3.81,5,94,Skripsi,7,77,Tidak Aktif,Ya,0
+202020,2019,47,3.45,3.76,7,105,Semhas,13,72,Aktif,Ya,1
+202021,2021,56,2.71,2.82,0,133,Belum,1,85,Tidak Aktif,Ya,0
+202022,2019,66,2.38,2.9,6,101,Sempro,14,75,Aktif,Tidak,0
+202023,2018,55,2.1,4.0,0,95,Judul ACC,5,86,Tidak Aktif,Tidak,0
+202024,2021,43,3.8,2.33,0,114,Sempro,14,78,Tidak Aktif,Tidak,1
+202025,2019,50,2.59,3.94,8,93,Sempro,1,63,Tidak Aktif,Ya,0
+202026,2022,46,2.16,2.37,1,133,Judul ACC,12,67,Aktif,Ya,1
+202027,2018,61,2.84,3.17,8,110,Sempro,6,80,Aktif,Tidak,0
+202028,2019,66,3.34,2.6,5,149,Belum,0,89,Aktif,Ya,0
+202029,2019,63,3.01,2.26,5,146,Belum,7,83,Tidak Aktif,Ya,0
+202030,2022,42,3.41,3.22,8,90,Skripsi,9,66,Aktif,Tidak,1
+202031,2018,44,3.48,2.31,4,128,Judul ACC,10,73,Tidak Aktif,Tidak,1
+202032,2018,72,2.18,2.85,4,92,Belum,10,68,Tidak Aktif,Ya,0
+202033,2021,67,3.1,2.86,0,97,Belum,4,94,Aktif,Tidak,0
+202034,2022,60,2.3,2.25,4,113,Belum,11,73,Aktif,Ya,0
+202035,2022,43,3.77,2.81,2,149,Judul ACC,5,71,Tidak Aktif,Ya,1
+202036,2020,56,3.56,2.82,3,107,Judul ACC,3,84,Aktif,Tidak,0
+202037,2019,59,3.63,2.92,4,142,Judul ACC,7,61,Aktif,Tidak,0
+202038,2020,42,3.73,3.93,4,112,Skripsi,12,94,Tidak Aktif,Ya,1
+202039,2020,62,2.36,3.93,4,92,Belum,19,87,Tidak Aktif,Tidak,0
+202040,2022,62,3.97,2.23,3,106,Belum,13,60,Aktif,Tidak,0
+202041,2018,44,3.9,3.84,5,132,Belum,9,92,Tidak Aktif,Tidak,1
+202042,2021,66,3.39,3.11,3,116,Semhas,5,99,Tidak Aktif,Tidak,0
+202043,2018,70,2.61,2.42,5,119,Semhas,14,73,Tidak Aktif,Ya,0
+202044,2018,49,2.57,3.33,5,95,Judul ACC,9,74,Aktif,Ya,0
+202045,2018,45,2.49,2.95,1,119,Semhas,20,96,Aktif,Tidak,1
+202046,2021,42,2.49,3.31,0,147,Belum,13,74,Aktif,Tidak,1
+202047,2022,68,2.5,3.7,7,98,Semhas,16,95,Tidak Aktif,Tidak,0
+202048,2022,69,2.85,3.81,7,147,Judul ACC,15,88,Tidak Aktif,Ya,0
+202049,2020,59,3.53,3.04,3,107,Semhas,2,78,Aktif,Tidak,0
+202050,2020,45,3.79,2.16,2,104,Semhas,4,73,Aktif,Tidak,1
+202051,2020,45,3.09,2.83,3,143,Semhas,12,97,Aktif,Tidak,1
+202052,2018,43,3.89,2.6,6,144,Semhas,17,94,Aktif,Tidak,1
+202053,2020,61,2.87,2.06,5,132,Semhas,5,89,Aktif,Ya,0
+202054,2022,59,3.13,2.05,6,98,Semhas,5,63,Tidak Aktif,Tidak,0
+202055,2019,72,2.91,2.68,6,107,Semhas,8,65,Tidak Aktif,Ya,0
+202056,2022,55,2.1,3.9,3,131,Belum,20,62,Aktif,Ya,0
+202057,2018,48,3.24,2.48,7,132,Belum,18,73,Tidak Aktif,Tidak,1
+202058,2020,46,2.34,3.21,1,139,Judul ACC,9,66,Aktif,Tidak,1
+202059,2021,60,2.79,3.43,1,127,Judul ACC,3,79,Aktif,Ya,0
+202060,2022,62,2.86,2.74,8,131,Sempro,0,86,Tidak Aktif,Ya,0
+202061,2020,45,3.27,3.66,2,117,Judul ACC,16,77,Tidak Aktif,Tidak,1
+202062,2022,49,2.54,3.7,1,107,Semhas,7,89,Tidak Aktif,Tidak,0
+202063,2021,65,3.7,2.36,3,112,Sempro,10,77,Tidak Aktif,Ya,0
+202064,2019,51,2.17,3.44,7,125,Judul ACC,15,91,Tidak Aktif,Ya,0
+202065,2020,47,2.44,3.38,4,132,Skripsi,11,90,Tidak Aktif,Tidak,1
+202066,2022,52,2.66,3.41,4,109,Sempro,7,67,Aktif,Tidak,0
+202067,2022,48,3.9,3.38,3,103,Semhas,8,97,Tidak Aktif,Ya,1
+202068,2019,66,2.59,2.72,4,90,Skripsi,4,77,Aktif,Ya,0
+202069,2020,63,3.39,2.25,7,96,Belum,18,78,Tidak Aktif,Tidak,0
+202070,2020,53,2.37,2.1,7,97,Belum,12,91,Aktif,Ya,0
+202071,2019,45,3.62,3.9,1,105,Belum,17,86,Aktif,Tidak,1
+202072,2021,69,2.59,3.18,6,109,Skripsi,19,63,Aktif,Ya,0
+202073,2019,63,2.53,2.16,3,101,Skripsi,2,70,Aktif,Tidak,0
+202074,2022,69,2.94,2.07,4,135,Sempro,14,64,Aktif,Tidak,0
+202075,2022,51,3.32,3.87,6,97,Skripsi,7,69,Tidak Aktif,Ya,0
+202076,2018,65,2.33,2.62,4,118,Belum,14,79,Tidak Aktif,Tidak,0
+202077,2022,42,2.99,2.16,0,146,Semhas,10,98,Tidak Aktif,Ya,1
+202078,2019,46,3.92,3.67,0,138,Sempro,18,62,Aktif,Tidak,1
+202079,2021,44,3.83,2.36,6,130,Semhas,2,90,Tidak Aktif,Tidak,1
+202080,2020,42,3.34,3.72,5,116,Semhas,9,85,Aktif,Tidak,1
+202081,2020,50,2.5,2.23,6,145,Skripsi,0,94,Tidak Aktif,Tidak,0
+202082,2019,44,3.04,3.25,7,130,Semhas,1,73,Tidak Aktif,Ya,1
+202083,2021,46,3.76,2.97,0,130,Skripsi,7,70,Tidak Aktif,Ya,1
+202084,2021,65,2.19,3.98,1,119,Belum,20,69,Tidak Aktif,Tidak,0
+202085,2020,68,2.83,2.96,7,105,Semhas,17,69,Tidak Aktif,Ya,0
+202086,2022,44,3.49,2.27,1,107,Semhas,10,92,Tidak Aktif,Ya,1
+202087,2020,44,3.67,3.16,7,145,Judul ACC,14,94,Tidak Aktif,Tidak,1
+202088,2022,62,3.53,2.75,5,145,Judul ACC,7,96,Tidak Aktif,Ya,0
+202089,2018,52,2.64,2.95,6,114,Judul ACC,15,62,Aktif,Tidak,0
+202090,2021,48,2.2,3.82,0,136,Judul ACC,13,69,Aktif,Tidak,1
+202091,2020,48,2.68,3.39,1,144,Sempro,17,84,Tidak Aktif,Tidak,1
+202092,2022,54,2.07,2.14,4,104,Belum,13,66,Aktif,Tidak,0
+202093,2020,46,3.81,2.09,0,108,Sempro,11,87,Aktif,Ya,1
+202094,2021,46,3.13,3.59,2,101,Belum,19,84,Aktif,Tidak,1
+202095,2019,63,2.46,3.28,7,106,Belum,14,78,Aktif,Ya,0
+202096,2020,48,3.98,2.6,6,134,Sempro,14,79,Aktif,Tidak,1
+202097,2021,49,2.21,2.76,5,126,Sempro,9,61,Tidak Aktif,Tidak,0
+202098,2022,43,3.73,3.56,0,148,Skripsi,15,78,Aktif,Tidak,1
+202099,2019,42,3.24,3.36,2,130,Belum,20,62,Tidak Aktif,Tidak,1
+202100,2022,65,2.73,2.26,4,110,Semhas,5,72,Aktif,Tidak,0
+202101,2022,42,3.83,3.66,4,148,Semhas,9,81,Aktif,Tidak,1
+202102,2019,44,3.51,2.45,6,144,Skripsi,11,65,Tidak Aktif,Ya,1
+202103,2022,45,2.25,2.74,4,127,Semhas,20,83,Aktif,Ya,1
+202104,2018,47,3.24,3.89,5,148,Skripsi,7,64,Tidak Aktif,Tidak,1
+202105,2021,61,2.23,2.09,0,109,Semhas,3,66,Aktif,Ya,0
+202106,2021,68,2.74,3.9,8,116,Skripsi,4,86,Aktif,Tidak,0
+202107,2021,47,3.88,2.56,5,103,Semhas,14,75,Tidak Aktif,Ya,1
+202108,2020,42,3.09,3.96,5,93,Semhas,8,72,Aktif,Tidak,1
+202109,2019,66,3.28,3.19,0,93,Sempro,7,68,Aktif,Ya,0
+202110,2019,53,3.17,3.63,3,111,Judul ACC,19,60,Tidak Aktif,Ya,0
+202111,2022,54,2.5,2.35,0,98,Belum,11,75,Tidak Aktif,Ya,0
+202112,2020,63,2.1,3.48,8,97,Belum,15,88,Tidak Aktif,Ya,0
+202113,2022,61,2.44,3.23,8,109,Semhas,20,61,Aktif,Tidak,0
+202114,2021,53,3.37,2.98,7,94,Belum,10,98,Aktif,Ya,0
+202115,2020,42,3.25,3.17,5,114,Skripsi,16,78,Tidak Aktif,Tidak,1
+202116,2018,44,3.71,3.3,8,136,Judul ACC,13,88,Aktif,Tidak,1
+202117,2021,51,2.8,3.46,5,117,Sempro,8,83,Aktif,Tidak,0
+202118,2018,47,3.66,2.19,1,137,Sempro,4,95,Aktif,Tidak,1
+202119,2018,52,2.82,3.75,6,145,Belum,9,98,Tidak Aktif,Tidak,0
+202120,2022,57,3.01,2.31,7,104,Belum,11,95,Tidak Aktif,Ya,0
+202121,2022,42,2.45,2.86,8,139,Skripsi,19,95,Aktif,Tidak,1
+202122,2019,53,2.55,3.52,5,112,Belum,5,69,Tidak Aktif,Ya,0
+202123,2018,72,2.18,3.06,6,116,Semhas,10,70,Tidak Aktif,Tidak,0
+202124,2020,44,3.55,3.14,1,146,Belum,4,70,Aktif,Ya,1
+202125,2021,62,3.32,2.97,7,116,Sempro,6,92,Aktif,Tidak,0
+202126,2018,49,2.57,3.36,7,123,Sempro,1,74,Tidak Aktif,Ya,0
+202127,2019,45,2.6,2.42,2,138,Sempro,9,80,Aktif,Ya,1
+202128,2021,45,2.35,2.76,3,122,Skripsi,11,64,Tidak Aktif,Ya,1
+202129,2018,42,2.92,2.16,5,126,Semhas,18,85,Tidak Aktif,Tidak,1
+202130,2021,62,2.04,2.65,7,143,Sempro,2,87,Aktif,Ya,0
+202131,2022,65,2.8,2.16,4,137,Sempro,7,81,Aktif,Ya,0
+202132,2018,55,3.06,2.39,5,112,Judul ACC,7,66,Aktif,Tidak,0
+202133,2019,48,3.2,3.52,1,101,Semhas,14,96,Tidak Aktif,Tidak,1
+202134,2020,65,2.3,2.14,7,130,Sempro,8,97,Aktif,Tidak,0
+202135,2018,67,2.62,2.9,0,113,Sempro,2,65,Tidak Aktif,Tidak,0
+202136,2022,46,3.91,3.48,0,118,Skripsi,20,72,Tidak Aktif,Tidak,1
+202137,2019,47,3.92,2.9,5,135,Belum,16,71,Aktif,Ya,1
+202138,2021,47,3.98,3.05,2,113,Sempro,9,84,Tidak Aktif,Tidak,1
+202139,2022,57,2.1,3.26,5,94,Sempro,3,95,Tidak Aktif,Tidak,0
+202140,2022,44,3.75,2.67,2,148,Sempro,9,85,Aktif,Ya,1
+202141,2022,44,2.75,3.58,2,132,Skripsi,2,87,Tidak Aktif,Ya,1
+202142,2020,52,2.36,2.43,7,102,Judul ACC,4,69,Aktif,Tidak,0
+202143,2022,54,3.54,3.67,8,92,Sempro,19,68,Tidak Aktif,Ya,0
+202144,2019,45,3.66,3.54,2,136,Semhas,1,86,Tidak Aktif,Ya,1
+202145,2022,60,2.57,3.5,7,104,Skripsi,7,79,Tidak Aktif,Ya,0
+202146,2022,48,3.97,2.92,4,139,Semhas,16,93,Tidak Aktif,Ya,1
+202147,2019,44,3.6,2.28,4,93,Semhas,11,95,Aktif,Ya,1
+202148,2018,49,3.53,2.55,8,99,Semhas,2,74,Tidak Aktif,Tidak,0
+202149,2021,52,2.11,3.0,3,114,Belum,11,74,Aktif,Tidak,0
+202150,2020,42,3.58,2.28,4,148,Semhas,4,90,Tidak Aktif,Ya,1
+202151,2018,43,2.51,3.67,8,150,Skripsi,16,87,Aktif,Tidak,1
+202152,2020,71,2.24,2.48,7,94,Belum,15,98,Aktif,Ya,0
+202153,2019,51,2.58,2.0,5,105,Skripsi,13,71,Aktif,Tidak,0
+202154,2022,44,3.09,3.57,8,125,Belum,12,90,Aktif,Tidak,1
+202155,2020,42,3.49,2.71,1,112,Judul ACC,20,66,Tidak Aktif,Ya,1
+202156,2020,42,3.09,3.63,2,143,Semhas,15,100,Aktif,Ya,1
+202157,2021,57,2.07,2.4,3,146,Belum,10,79,Tidak Aktif,Tidak,0
+202158,2018,48,3.51,2.38,5,145,Belum,20,81,Tidak Aktif,Ya,1
+202159,2020,44,2.87,2.8,7,147,Semhas,10,71,Tidak Aktif,Tidak,1
+202160,2022,52,2.53,2.17,6,95,Semhas,19,71,Tidak Aktif,Tidak,0
+202161,2018,50,2.66,2.59,7,128,Semhas,5,88,Tidak Aktif,Tidak,0
+202162,2020,43,3.23,2.87,0,94,Semhas,11,92,Aktif,Ya,1
+202163,2022,46,3.36,2.88,2,94,Judul ACC,20,83,Tidak Aktif,Tidak,1
+202164,2018,61,3.21,3.36,5,113,Semhas,2,96,Aktif,Tidak,0
+202165,2020,44,3.3,2.5,1,91,Judul ACC,15,93,Tidak Aktif,Ya,1
+202166,2020,45,3.41,2.43,4,134,Semhas,6,67,Aktif,Ya,1
+202167,2019,48,3.8,2.89,1,141,Sempro,11,64,Tidak Aktif,Tidak,1
+202168,2019,48,3.42,3.85,2,140,Sempro,16,74,Aktif,Ya,1
+202169,2019,42,2.47,2.99,5,125,Skripsi,11,89,Aktif,Ya,1
+202170,2020,44,2.8,3.43,7,123,Semhas,13,96,Aktif,Ya,1
+202171,2018,62,2.9,3.36,5,98,Skripsi,20,97,Aktif,Ya,0
+202172,2022,47,3.82,2.11,1,123,Judul ACC,9,70,Aktif,Tidak,1
+202173,2019,69,2.69,3.88,4,144,Belum,8,72,Tidak Aktif,Ya,0
+202174,2020,48,3.23,2.19,2,127,Skripsi,4,70,Tidak Aktif,Ya,1
+202175,2018,69,2.16,3.9,4,131,Judul ACC,18,86,Aktif,Tidak,0
+202176,2022,54,2.58,3.91,7,105,Semhas,9,89,Aktif,Ya,0
+202177,2021,53,2.83,2.93,5,128,Judul ACC,10,80,Tidak Aktif,Tidak,0
+202178,2020,52,3.03,2.21,3,119,Belum,8,88,Aktif,Ya,0
+202179,2018,54,2.58,2.77,6,105,Judul ACC,10,96,Tidak Aktif,Ya,0
+202180,2021,55,3.99,2.93,4,121,Belum,2,85,Tidak Aktif,Ya,0
+202181,2022,45,2.71,2.1,7,128,Semhas,9,94,Aktif,Ya,1
+202182,2019,66,3.76,3.46,6,113,Belum,12,63,Aktif,Tidak,0
+202183,2020,61,2.15,3.01,8,107,Skripsi,19,67,Aktif,Ya,0
+202184,2020,50,3.59,2.68,5,138,Judul ACC,6,98,Tidak Aktif,Ya,0
+202185,2018,68,2.27,2.67,7,123,Semhas,4,98,Aktif,Tidak,0
+202186,2020,64,2.33,3.98,4,127,Sempro,16,92,Tidak Aktif,Tidak,0
+202187,2018,69,2.74,3.35,6,127,Sempro,20,61,Tidak Aktif,Tidak,0
+202188,2022,48,3.16,3.44,7,100,Skripsi,20,99,Tidak Aktif,Ya,1
+202189,2019,62,2.06,3.9,1,102,Belum,14,80,Tidak Aktif,Ya,0
+202190,2019,70,2.82,3.55,7,145,Belum,4,93,Aktif,Tidak,0
+202191,2021,46,3.05,2.63,2,119,Skripsi,10,94,Tidak Aktif,Tidak,1
+202192,2021,59,2.38,2.49,8,109,Judul ACC,9,78,Aktif,Tidak,0
+202193,2021,60,2.7,3.87,4,108,Belum,18,94,Tidak Aktif,Tidak,0
+202194,2019,43,2.58,2.58,1,112,Semhas,20,76,Tidak Aktif,Ya,1
+202195,2022,50,2.54,3.12,4,98,Belum,19,97,Aktif,Ya,0
+202196,2022,66,2.45,2.47,1,116,Sempro,15,66,Aktif,Ya,0
+202197,2019,51,2.81,3.87,7,120,Judul ACC,9,80,Tidak Aktif,Ya,0
+202198,2022,48,2.46,3.48,0,148,Judul ACC,13,71,Aktif,Tidak,1
+202199,2021,58,2.37,3.5,4,146,Belum,0,79,Aktif,Tidak,0
+202200,2021,48,3.98,3.09,7,146,Judul ACC,16,89,Tidak Aktif,Ya,1
